@@ -3,7 +3,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-st.title("Streamlit 요소들 예시 페이지")
+st.title("Streamlit Elements Demo")
 
 st.header("텍스트 요소들")
 st.subheader("서브헤더")
