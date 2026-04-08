@@ -1,10 +1,20 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 import matplotlib
+import matplotlib.pyplot as plt
+import matplotlib.font_manager as fm
+from pathlib import Path
+
 matplotlib.use('Agg')  # 백엔드 설정
-plt.rcParams['font.family'] = 'DejaVu Sans'  # 기본 폰트
+font_path = Path(__file__).resolve().parents[1] / "fonts" / "NotoSansKR-Regular.ttf"
+if font_path.exists():
+    fm.fontManager.addfont(str(font_path))
+    plt.rcParams['font.family'] = 'Noto Sans KR'
+else:
+    plt.rcParams['font.family'] = 'DejaVu Sans'
+plt.rcParams['axes.unicode_minus'] = False
+
 import plotly.express as px
 import altair as alt
 
